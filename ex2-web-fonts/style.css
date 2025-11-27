@@ -1,1 +1,9 @@
-/* Start coding here */
+@font-face {
+  font-family: iannnnnCPU;
+  src: url('/ex2-web-fonts/fonts/2005_iannnnnCPU.ttf');
+}
+
+*{
+  box-sizing: border-box;
+  font-family: iannnnnCPU;
+}
